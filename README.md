@@ -17,6 +17,7 @@
   <a href="https://huggingface.co/datasets/ZHEN-04/CaptchaArena-Trajectories"><img src="https://img.shields.io/badge/🤗%20Trajectories-gated-orange" alt="Trajectories"></a>
   <a href="https://huggingface.co/ZHEN-04/CaptchaAgent"><img src="https://img.shields.io/badge/🤗%20Model-CaptchaAgent-yellow" alt="Model"></a>
   <a href="https://arxiv.org/abs/2609.31957"><img src="https://img.shields.io/badge/arXiv-2609.31957-b31b1b.svg" alt="arXiv"></a>
+  <img src="https://img.shields.io/badge/ICLR-2027-4b44ce.svg" alt="ICLR 2027">
 </p>
 
 <p align="center">
@@ -50,6 +51,7 @@ dataset design, CaptchaAgent and all results are in the [paper](https://arxiv.or
 
 ## Updates
 
+- **2026-12** — CaptchaArena is accepted to ICLR 2027.
 - **2026-09-29** — Model release: the CaptchaAgent weights,
   [ZHEN-04/CaptchaAgent](https://huggingface.co/ZHEN-04/CaptchaAgent).
 - **2026-09-25** — Paper released on arXiv:
@@ -230,7 +232,7 @@ What is out, and what is still coming.
 - [x] **Training trajectories** — reasoning-annotated trajectories over `Train` / `Val`,
       one per puzzle,
       [on the Hub](https://huggingface.co/datasets/ZHEN-04/CaptchaArena-Trajectories).
-- [x] **Paper** — [arXiv:2609.31957](https://arxiv.org/abs/2609.31957).
+- [x] **Paper** — ICLR 2027, [arXiv:2609.31957](https://arxiv.org/abs/2609.31957).
 - [x] **Human baseline** — per-type accuracy and solve time on the whole `Test` split, in
       the paper (App. G, Table 9).
 - [x] **CaptchaAgent weights** — the Qwen3.5-9B checkpoints after SFT and after GRPO,
@@ -242,7 +244,7 @@ What is out, and what is still coming.
 
 ## Citation
 
-If you use CaptchaArena, please cite:
+If you use CaptchaArena (ICLR 2027), please cite:
 
 ```bibtex
 @article{zhang2026captchaarena,
