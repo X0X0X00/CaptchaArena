@@ -15,7 +15,7 @@
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3.10+-blue.svg" alt="Python"></a>
   <a href="https://huggingface.co/datasets/ZHEN-04/CaptchaArena"><img src="https://img.shields.io/badge/🤗%20Bench-gated-orange" alt="Bench"></a>
   <a href="https://huggingface.co/datasets/ZHEN-04/CaptchaArena-Trajectories"><img src="https://img.shields.io/badge/🤗%20Trajectories-gated-orange" alt="Trajectories"></a>
-  <a href="https://huggingface.co/ZHEN-04/CaptchaAgent"><img src="https://img.shields.io/badge/🤗%20Model-CaptchaAgent-yellow" alt="Model"></a>
+  <a href="https://huggingface.co/ZHEN-04/CaptchaAgent"><img src="https://img.shields.io/badge/🤗%20Model-gated-orange" alt="Model"></a>
   <a href="https://arxiv.org/abs/2609.31957"><img src="https://img.shields.io/badge/arXiv-2609.31957-b31b1b.svg" alt="arXiv"></a>
   <a href="https://openreview.net/forum?id=vuvblinoH8"><img src="https://img.shields.io/badge/ICLR-2027-4b44ce.svg" alt="ICLR 2027"></a>
 </p>
@@ -233,11 +233,12 @@ What is out, and what is still coming.
 - [x] **Training trajectories** — reasoning-annotated trajectories over `Train` / `Val`,
       one per puzzle,
       [on the Hub](https://huggingface.co/datasets/ZHEN-04/CaptchaArena-Trajectories).
-- [x] **Paper** — ICLR 2027, [arXiv:2609.31957](https://arxiv.org/abs/2609.31957).
+- [x] **Paper** — ICLR 2027 ([OpenReview](https://openreview.net/forum?id=vuvblinoH8)),
+      [arXiv:2609.31957](https://arxiv.org/abs/2609.31957).
 - [x] **Human baseline** — per-type accuracy and solve time on the whole `Test` split, in
       the paper (App. G, Table 9).
-- [x] **CaptchaAgent weights** — the Qwen3.5-9B checkpoints after SFT and after GRPO,
-      [on the Hub](https://huggingface.co/ZHEN-04/CaptchaAgent).
+- [x] **CaptchaAgent weights** — the Qwen3.5-9B checkpoints after SFT (`SFT/`) and after
+      GRPO (`RL/`), gated, [on the Hub](https://huggingface.co/ZHEN-04/CaptchaAgent).
 - [ ] **Training code** — supervised fine-tuning, plus the multi-turn GRPO setup that
       drives this environment as a live rollout target (configuration: paper, App. K
       and L).
